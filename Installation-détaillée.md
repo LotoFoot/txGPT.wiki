@@ -11,3 +11,5 @@ Ce guide étend le README pour une installation pas-à-pas sur Kali Linux, Linux
 **Conseil** : Utilisez un venv Python pour éviter conflits : `python3 -m venv venv ; source venv/bin/activate`.
 
 ## Étape 1 : Cloner le repo
+git clone https://github.com/LotoFoot/txGPT.git
+cd txGPT
